@@ -1,0 +1,105 @@
+@font-face {
+  font-family: "Roboto Mono";
+  src: url("../fonts/robotMono/static/RobotoMono-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Roboto Mono";
+  src: url("../fonts/robotMono/static/RobotoMono-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Roboto Mono";
+  src: url("../fonts/robotMono/static/RobotoMono-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  --cor-fundo: rgb(143, 192, 221);  /* a sua cor atual */
+  --cor-card: #ffffff;
+  --cor-texto: #1f2a37;
+  --raio: 16px;
+}
+
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 30vh;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  font-family: "Roboto Mono", monospace;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.title {
+  width: 100%;
+  max-width: 360px;
+  padding: 1.5rem 2rem;
+  background-color: var(--cor-card);
+  border-radius: var(--raio);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+  text-align: center;
+}
+
+.main-text {
+  margin-top: 30px;
+  font-size: 50px;
+  font-weight: 700; /* normal */
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+nav {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  height: 30px;
+  background-color: rgb(17, 31, 94);
+  color: white;
+}
+
+#sobre {
+  margin-left: auto;
+  padding-right: 10px;
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+main {
+  margin-top: 50px;
+}
+
+fieldset {
+  border-radius: 10px;
+  border: 3px solid rgb(46, 46, 46);
+  width: calc(auto + 20px);
+  height: 100%;
+}
+
+legend {
+  font-weight: 700;
+  text-decoration-style: double;
+}
+
