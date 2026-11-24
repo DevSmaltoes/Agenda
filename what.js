@@ -1,0 +1,1 @@
+console.log("bem vindo ao whatzapi, mandi mensagen")
