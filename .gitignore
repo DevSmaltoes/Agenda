@@ -1,3 +1,7 @@
 .env
 dist
 node_modules
+.clinerules
+.vscode
+package-lock
+package-json
