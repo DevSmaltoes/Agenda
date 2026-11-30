@@ -23,7 +23,7 @@
 }
 
 :root {
-  --cor-fundo: rgb(86, 184, 241);  /* a sua cor atual */
+  --cor-fundo: rgb(0, 162, 255);  /* a sua cor atual */
   --cor-card: #ffffff;
   --cor-texto: #1f2a37;
   --raio: 16px;
